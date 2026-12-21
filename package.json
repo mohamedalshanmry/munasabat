@@ -1,0 +1,49 @@
+{
+  "bin": {
+    "munasabat": "bin/munasabat.js"
+  },
+  "description": "Arabic-first marketing occasions calendar for the Arab world: Ramadan, Eid, national days, White Friday and more — as a library, CLI, and iCalendar export.",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./occasions": "./src/occasions.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "arabic",
+    "marketing",
+    "calendar",
+    "ramadan",
+    "eid",
+    "hijri",
+    "saudi",
+    "mena",
+    "occasions",
+    "ics"
+  ],
+  "license": "MIT",
+  "main": "src/index.js",
+  "name": "munasabat",
+  "scripts": {
+    "demo": "node bin/munasabat.js upcoming --country SA --days 120",
+    "test": "node --test"
+  },
+  "type": "module",
+  "version": "0.1.0",
+  "author": "Mohamed Alshamry",
+  "homepage": "https://github.com/mohamedalshanmry/munasabat#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohamedalshanmry/munasabat.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mohamedalshanmry/munasabat/issues"
+  }
+}
