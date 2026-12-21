@@ -1,0 +1,38 @@
+name: إضافة مناسبة · Add an occasion
+description: اقترح مناسبة أو بلدًا ناقصًا · Suggest a missing occasion or country
+title: "[Occasion] "
+labels: ["dataset", "good first issue"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: اسم المناسبة · Occasion name
+      placeholder: "مثال: عيد العرش المغربي · Morocco Throne Day"
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: البلد · Country
+      placeholder: "MA"
+    validations:
+      required: true
+  - type: input
+    id: date-rule
+    attributes:
+      label: متى تحدث كل سنة؟ · When does it happen each year?
+      placeholder: "30 يوليو كل سنة / 1 رمضان / آخر جمعة من نوفمبر"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: مصدر التاريخ · Source for the date
+      placeholder: "رابط جهة رسمية أو مصدر موثوق"
+    validations:
+      required: true
+  - type: textarea
+    id: marketing-note
+    attributes:
+      label: ملاحظة تسويقية · Marketing note
+      description: لماذا تهم هذه المناسبة فرق التسويق؟ ومتى يجب أن يبدأ التجهيز؟
